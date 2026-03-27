@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Video Editor | Agil Irsyad</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --container-bg: #1e1e1e;
+            --text-primary: #ffffff;
+            --text-secondary: #b3b3b3;
+            --accent-color: #6b4ce6; /* Aksen ungu kebiruan ala software editing */
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--container-bg);
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-bottom: 4px solid var(--accent-color);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            margin-top: 5px;
+            font-weight: 400;
+        }
+
+        .contact-info {
+            color: var(--text-secondary);
+            font-size: 0.9em;
+            margin-top: 15px;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 20px;
+        }
+
+        .section {
+            background-color: var(--container-bg);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .section h3 {
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+            margin-top: 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            background-color: #2a2a2a;
+            margin-bottom: 8px;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 15px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 15px;
+        }
+
+        .experience-item:last-child {
+            border-bottom: none;
+        }
+
+        .date {
+            color: var(--accent-color);
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .grid-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>AGIL IRSYAD [cite: 1]</h1>
+        <h2>VIDEO EDITOR [cite: 2]</h2>
+        <div class="contact-info">
+            📞 0857-7734-7118 [cite: 4] | ✉️ gilirsyad02@gmail.com [cite: 6] <br>
+            📍 Jl Jeruk Manis 1 No.30, Kel. Kebon Jeruk, Kec Kebon Jeruk, Jakarta Barat [cite: 8, 9, 10]
+        </div>
+    </header>
+
+    <div class="section">
+        <h3>Tentang Saya</h3>
+        <p>Saya adalah video editor profesional yang berpengalaman dalam menciptakan konten visual yang menarik dan bermakna[cite: 26]. Lahir pada tanggal 2 Agustus 2002 dan lulus pada tahun 2020, saya memiliki kemampuan teknis dan kreatif dalam editing video[cite: 27].</p>
+    </div>
+
+    <div class="grid-layout">
+        <div class="left-column">
+            <div class="section">
+                <h3>Keahlian</h3>
+                <ul>
+                    <li>Adobe Premiere pro [cite: 14]</li>
+                    <li>Adobe Photoshop [cite: 15]</li>
+                    <li>Capcut [cite: 16]</li>
+                    <li>Final Cut Pro [cite: 17]</li>
+                    <li>Videography [cite: 18]</li>
+                    <li>Photography [cite: 19]</li>
+                    <li>Ms Office [cite: 20]</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>Kesukaan</h3>
+                <ul>
+                    <li>Bermain Drum [cite: 22]</li>
+                    <li>Musik [cite: 23]</li>
+                    <li>Otomotif Motor [cite: 24]</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h3>Pendidikan</h3>
+                <div class="education-item">
+                    <strong>SMK Satria Jakarta</strong> [cite: 30]<br>
+                    <span class="date">2017 - 2020</span> [cite: 29]
+                </div>
+                <div class="education-item">
+                    <strong>MTSn 35 Jakarta</strong> [cite: 32]<br>
+                    <span class="date">2014 - 2017</span> [cite: 31]
+                </div>
+                <div class="education-item">
+                    <strong>SDN 09 Petang Kebon Jeruk</strong> [cite: 34]<br>
+                    <span class="date">2008 - 2014</span> [cite: 33]
+                </div>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="section">
+                <h3>Pengalaman</h3>
+                <div class="experience-item">
+                    <strong>PT Imaji Prosa Indonesia</strong> <span class="date">(2022 - 2024)</span><br>
+                    Video Editor [cite: 36]
+                </div>
+                <div class="experience-item">
+                    <strong>PT Sayur Untuk Semua</strong> <span class="date">(2022 - 2022)</span><br>
+                    Admin Online Segari [cite: 37, 38]
+                </div>
+                <div class="experience-item">
+                    <strong>Toko Online Shop</strong> <span class="date">(2020 - 2022)</span><br>
+                    Admin Toko Online Marketplace [cite: 39, 40]
+                </div>
+                <div class="experience-item">
+                    <strong>RQS Studio Photography</strong> <span class="date">(2019 - 2020)</span><br>
+                    Operator & editing photo (Magang) [cite: 41]
+                </div>
+                <div class="experience-item">
+                    <strong>Anggota Organisasi Getsmart</strong> <span class="date">(2018 - 2019)</span><br>
+                    Humas & Creative Center [cite: 42]
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Highlight Portofolio Video</h3>
+                <ul>
+                    <li><a href="https://www.youtube.com/watch?v=UFNgRZdmzXw" target="_blank">Mom's Journey Saharjo - Brawijaya Healthcare</a> [cite: 54, 55]</li>
+                    <li><a href="https://www.youtube.com/watch?v=UFNgRZdmzXw" target="_blank">Ucapan Idul Fitri 2024 - Pupuk Indonesia</a> [cite: 70, 71]</li>
+                    <li><a href="https://youtu.be/TfA75cy-gV8?si=IhtRazDg6UWrgZlu" target="_blank">Jungle School - Sispala SMK Satria</a> [cite: 77, 78]</li>
+                    <li><a href="https://www.youtube.com/watch?v=UFNgRZdmzXw" target="_blank">Hannover Masse Jerman 2023</a> [cite: 73, 74]</li>
+                </ul>
+                <p style="font-size: 0.85em; color: var(--text-secondary); margin-top: 15px;">
+                    *Tautan di atas dapat diklik untuk langsung menuju video karya saya.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
